@@ -1,0 +1,17 @@
+# Never commit publisher private keys or local credentials
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+private/
+secrets/
+client_secret*.json
+update-staging/
+yayin-*/
+*.asar
+*.zip
+manifest.sig
+manifest.json
+!update-public.pem
